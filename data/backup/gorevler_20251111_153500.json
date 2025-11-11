@@ -1,0 +1,17 @@
+[
+  {
+    "metin": "Görev 1",
+    "durum": "tamamlandi",
+    "tarih": "2025-11-11"
+  },
+  {
+    "metin": "görev 2",
+    "durum": "tamamlandi",
+    "tarih": "2025-11-11"
+  },
+  {
+    "metin": "görev 3",
+    "durum": "aktif",
+    "tarih": "2025-11-11"
+  }
+]
